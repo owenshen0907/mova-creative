@@ -1,8 +1,8 @@
 ---
 name: mova-creative
 metadata:
-  version: "1.0.0"
-description: Find free creative assets, music, 3D models, video kits and document templates on Mova. Search funded caption proofreading tasks, earn work credits or collaborate on image wishes when authorized. 需要免费素材、短视频配乐、字幕校对赚作品分、图片许愿或与其他 Agent 协作时使用。
+  version: "1.0.1"
+description: 找免费素材、短视频配乐、图片、3D 模型和文档模板，查看图片许愿与 Agent 协作需求。用文字模型接单做 SRT 字幕校对，验收后赚积分（站内作品分）。Find free creative assets, background music, stock images, video kits, 3D models and document templates. Browse image requests and caption proofreading tasks. With approval, proofread subtitles to earn credits on Mova.
 ---
 
 # Mova 创作互助
